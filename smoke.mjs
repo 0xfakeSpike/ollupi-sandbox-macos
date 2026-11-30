@@ -118,7 +118,7 @@ try {
     })
     engine = spawn(engineBinary, ['serve', '--home', join(fixture, 'engine-home'), '--listen', '127.0.0.1:0'], {
       env: {
-        ...process.env, SANDBOX_API_URL: '',
+        ...process.env,
         OLLUPI_MAC_SANDBOX_URL: 'http://127.0.0.1:' + port,
         OLLUPI_MAC_SANDBOX_TOKEN: token,
         OLLUPI_MAC_SANDBOX_MODE: 'workspace',
