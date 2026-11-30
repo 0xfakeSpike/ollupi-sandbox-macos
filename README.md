@@ -44,7 +44,7 @@ NAS with a firewall, and keep the endpoint off the public internet.
 
 Pass `OLLUPI_MAC_SANDBOX_URL` (for example `https://mac-mini.lan:59191`)
 and `OLLUPI_MAC_SANDBOX_TOKEN` to the Ollupi container to save or update its
-`mac` row in `data/sandbox-settings.sqlite`. Subsequent starts can use the
+`mac` row in `data/deployment.sqlite`. Subsequent starts can use the
 stored row. The token must match the runner. Install the issuing CA in the
 container if needed.
 For GitHub project workspaces, set `"manageWorkspaces": true` in the runner
