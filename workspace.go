@@ -398,7 +398,7 @@ func (b *workspaceBridge) cloneRepository(ctx context.Context, box sandbox.Box, 
 	}
 	defer git.Close()
 	env := map[string]string{"GIT_TERMINAL_PROMPT": "0", "GIT_SSH_COMMAND": "ssh -o BatchMode=yes"}
-	result, err := git.Run(ctx, sandbox.Command{Program: "/usr/bin/git", Cwd: "/", Timeout: 2 * time.Minute, Env: env,
+	result, err := git.Run(ctx, sandbox.Command{Program: "/usr/bin/git", Cwd: "/", Timeout: 30 * time.Minute, Env: env,
 		Args: []string{"-c", "protocol.ext.allow=never", "-c", "protocol.file.allow=never", "clone", "--no-checkout", "--template=", "--", req.Repository, dst}})
 	if err != nil {
 		return err
